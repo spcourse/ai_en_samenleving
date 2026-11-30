@@ -30,9 +30,10 @@ Aan het einde van week 5 kun je:
 
 ## Studiemateriaal
 
-- [Hoorcollege 5: AI & Cognitie](PAIS_HC5_.pdf)
+- [Hoorcollege 5: AI & Cognitie deel I](PAIS_HC5_cognitie1.pdf)
+- [Hoorcollege 5: AI & Cognitie deel II](PAIS_HC5_cognitie2.pdf)
 - [Werkcollege 5: AI & Cognitie](PAIS_WC5_AI&cognitie.pdf)
-
+- [Slides scrijflab betoog](PAIS_schrijflab.pdf)
 
 ## Extra materiaal
 - Geen extra materiaal deze week
