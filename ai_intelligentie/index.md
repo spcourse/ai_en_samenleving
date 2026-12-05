@@ -1,18 +1,20 @@
-In het eerste gedeelte van het laatste hoorcollege gaan wij het hebben over wat intelligentie is en in hoe verre wij kunnen zeggen dat AI systemen feitelijk intelligent zijn.
+# Week 7: Kunstmatig & intelligentie
 
-In het tweede gedeelte wordt de inhoud van het vak samengevat.
+De afgelopen weken hebben we veel facetten gezien van AI in onze samenleving. In deze laatste week gaan wij in op de kern van kunstmatige intelligentie: wat verstaan wij eigenlijk onder intelligentie? En wanneer is iets intelligent?
 
-## Wat kun je aan het eind van week 7
 
-- Nog doen
+## Leerdoelen
+- De student kan het begrip intelligentie uitleggen vanuit verschillende disciplines.
 
-## SLEUTELBEGRIPPEN WEEK 7
 
-- Nog doen
+## Sleutelbegrippen
+- 
 
-## STUDIEMATERIAAL
+## Studiemateriaal
 
-- Hier zijn de slides van het hoorcollege.
-- Hier zijn de slides van de werkgroep
+- [Hoorcollege 7: AI & Intelligentie deel I](PAIS_HC6_intelligentie.pdf)
+- [Werkcollege 7: AI & Intelligentie](PAIS_WC6_AI&intelligentie.pdf)
+- Oefententamen
 
-## EXTRA's
+## Extra materiaal
+- Geen extra materiaal deze week
