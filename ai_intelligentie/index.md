@@ -1,20 +1,33 @@
 # Week 7: Kunstmatig & intelligentie
 
 De afgelopen weken hebben we veel facetten gezien van AI in onze samenleving. In deze laatste week gaan wij in op de kern van kunstmatige intelligentie: wat verstaan wij eigenlijk onder intelligentie? En wanneer is iets intelligent?
+In het laatste deel van het hoorcollege vatten we het vak samen. Het is een breed vak, waar veel aspecten aan het bod zijn gekomen. Wat bindt het allemaal samen? We blikken gelijk vooruit op het schriftelijk tentamen, wat word je verwacht te kennen en te kunnen?
+Bij het werkcollege op donderdag gaan we verder in op intelligentie, daarin behandelen we de Turing test en lezen jullie over een weddenschap of de computer de Turing test weet te verslaan voor 2029. Op vrijdag staat er deze week een tweede werkcollege geroosterd. We behandelen dan het oefententamen, die jullie ter voorbereiding deze week maken. Zo zijn jullie zo goed mogelijk voorbereid op het schriftelijk tentamen en weten jullie wat er van jullie verwacht wordt. 
 
 
 ## Leerdoelen
-- De student kan het begrip intelligentie uitleggen vanuit verschillende disciplines.
+- De student kan het begrip intelligentie uitleggen vanuit verschillende perspectieven en een afweging daarin maken.
+- Een aantal beperkingen en vraagstukken benoemen die spelen in de debat over wat intelligentie is.
+- Een positie innemen ten opzichte van de vraag of een systeem (bv. een KI model) wel of niet intelligent is en deze onderbouwen.
 
 
 ## Sleutelbegrippen
-- 
+- **Intelligentie**
+- **Extended mind**
+- **Singulariteit**
+- **AGI**
+- **Agentische AI**
+- **Turing test**
+
 
 ## Studiemateriaal
 
-- [Hoorcollege 7: AI & Intelligentie deel I](PAIS_HC6_intelligentie.pdf)
-- [Werkcollege 7: AI & Intelligentie](PAIS_WC6_AI&intelligentie.pdf)
+- [Hoorcollege 7: AI & Intelligentie deel I](PAIS_HC7_intelligentie1.pdf)
+- [Hoorcollege 7: AI & Intelligentie deel II](PAIS_HC7_intelligentie2.pdf)
+- [Werkcollege 7: AI & Intelligentie](PAIS_WC7_AI&intelligentie.pdf)
+- [Turing Test Bet - Kapor VS Kurzweil](https://longbets.org/1/)
 - Oefententamen
+
 
 ## Extra materiaal
 - Geen extra materiaal deze week
