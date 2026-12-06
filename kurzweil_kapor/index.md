@@ -1,4 +1,4 @@
-# Huiswerk voor werkgroep 1
+# Voorbereidende Opdracht WC7 (~30min)
 
 In de eerste werkgroep gaan we dieper in op de **Turingtest** en de door Ray Kurzweil voorspelde **singulariteit**.
 
@@ -11,8 +11,8 @@ In de eerste werkgroep gaan we dieper in op de **Turingtest** en de door Ray Kur
    > “By 2029 no computer — or ‘machine intelligence’ — will have passed the Turing Test.”
 
 3. Lees de argumenten waarmee:
-   - predictor **Mitchell Kapor** zijn positie onderbouwt;
-   - uitdager **Ray Kurzweil** zijn positie onderbouwt.
+   - Predictor **Mitchell Kapor** zijn positie onderbouwt;
+   - Uitdager **Ray Kurzweil** zijn positie onderbouwt.
 
 ## Opdracht
 
