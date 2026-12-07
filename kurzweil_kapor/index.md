@@ -1,4 +1,4 @@
-# Voorbereidende Opdracht WC7 (~30min)
+# Voorbereidende opdracht werkcollege 7 (~30min)
 
 In de eerste werkgroep gaan we dieper in op de **Turingtest** en de door Ray Kurzweil voorspelde **singulariteit**.
 

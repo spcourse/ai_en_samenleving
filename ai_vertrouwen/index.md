@@ -29,4 +29,4 @@ Een groot risico van dit type modellen is dat het voor ons heel moeilijk wordt o
 - [KU Leuven - AI voor iedereen: Grote taalmodellen](https://ai.kuleuven.be/aivooriedereen/grote-taalmodellen)
 
 ## Extra materiaal
-- Geen extra materiaal deze week
+- [https://transformer-circuits.pub](https://transformer-circuits.pub/2025/attribution-graphs/methods.html): Hoe 'redeneert' een LLM tot een antwoord? Deze onderzoekers hebben een manier gevonden om de redeneerstappen expliciet te maken. Een kijkje in de black-box als het ware.
