@@ -13,17 +13,25 @@ Aan het einde van week 2 kun je:
 
 - Uitleggen wat lineaire regressie is en hoe het werkt.
 - Lineaire regressie op een gegeven dataset toepassen.
+- Uitleggen wat het verschil is tussen trainingsdata en testdata en waarom wij beide nodig hebben.
+- Een model evalueren met MSE.
 - Uitleggen wat privacy is en welke functie privacy heeft.
 - Evalueren hoe bepaalde AI praktijken of applicaties privacy beperken en een positie betrekken tot het gebruik van deze praktijken/applicaties.
 - Positieve en negatieve vrijheid onderscheiden en herkennen wanneer deze begrippen van toepassing zijn
+- Herkennen wanneer en hoe AI applicaties gebruik maken van cognitive biases.
+
 
 ## Sleutelbegrippen
 
 - **Lineaire regressie**
 - **Squared error loss function**
 - **Partial derivative**
+- **Trainingsdata & testdata**
+- **MSE**
 - **Privacy**
 - **Positieve & negatieve vrijheid**
+- **Conformity bias, prestige bias, confirmation bias, attention bias, information bias**
+
 
 ## Studiemateriaal
 

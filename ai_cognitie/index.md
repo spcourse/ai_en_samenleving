@@ -13,19 +13,29 @@ Ten slotte gaan wij deze week aan de slag met het schrijven van een betoog. Nada
 
 Aan het einde van week 5 kun je:
 
--	De student kan uitleggen wat een perceptron is en hoe een perceptron getraind wordt.
-- De student kan de opbouw van een simpel feed forward neural network uitleggen en beredeneren hoe aanpassen van de kernparameters van het netwerk de output van het systeem beïnvloeden.
-- De student kan voor een gegeven systeem beoordelen of het gebruik maakt van supervised, unsupervised of reinforcement learning.
-- De student kent kernvraagstukken in het debat over de cognitieve gevolgen van social media en AI.
-- De student kan een weloverwogen afweging maken tussen voor- en nadelen van interventies in het gebruik van social media en AI, met name de ban op social media voor minderjarigen.
+- De opbouw van een perceptron uitleggen en hoe dit model op visuele data getraind kan worden.
+- Toelichten wat de beperkingen zijn van een perceptron en hoe deze kunnen worden overkomen door neurale netwerken.
+- De opbouw van een simpel feed forward neural network uitleggen en beredeneren hoe aanpassingen van de kernparameters van het netwerk de output beïnvloeden.
+- Basale voorspellingen maken over hoe gradient descent de modelparameters beïnvloedt.
+- Voor een gegeven systeem beoordelen of het gebruik maakt van supervised, unsupervised of reinforcement learning.
+- Kernvraagstukken in het debat over de cognitieve gevolgen van social media en AI benoemen.
+- Een weloverwogen afweging maken tussen voor- en nadelen van interventies in het gebruik van social media en AI, met name de ban op social media voor minderjarigen.
+- Een positie betrekken ten opzichte van de inzet van GenAI in het onderwijs.
+- Een kritische houding innemen ten opzichte van de inzet van GenAI in het onderwijs.
 
 
 ## Sleutelbegrippen
 
 - **Perceptron**
-- **Neural network**
+- **Neural network & deep network**
 - **Input layer, hidden layer, output layer**
+- **Universal approximation theorem**
+- **Backpropagation**
 - **Supervised, unsupervised & reinforcement learning**
+- **The anxious generation**
+- **EU KIDS act**
+- **AI psychosis & sycophancy**
+- **Cognitive surrender**
 
 
 ## Studiemateriaal
@@ -34,6 +44,7 @@ Aan het einde van week 5 kun je:
 - [Hoorcollege 5: AI & Cognitie deel II](PAIS_HC5_cognitie2.pdf)
 - [Werkcollege 5: AI & Cognitie](PAIS_WC5_AI&cognitie.pdf)
 - [Slides scrijflab betoog](PAIS_schrijflab.pdf)
+
 
 ## Extra materiaal
 - Geen extra materiaal deze week

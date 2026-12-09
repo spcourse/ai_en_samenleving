@@ -17,11 +17,10 @@ Aan het einde van week 1 kun je:
 
 ## Sleutelbegrippen
 
-- **Kunstmatige intelligentie** als onderzoeksgebied en technologie
-- **Symbolic/sub-symbolic KI**
+- **Kunstmatige intelligentie** als artefact, onderzoeksgebied en technologie
+- **Symbolic/sub-symbolic AI**
 - **Structurele verandering**
-- **Technologie**
-- **Artefact**
+- **Technologie & artefact**
 - **Instrumentalisme, Determinisme & Mediation Theory**
 
 ## Studiemateriaal

@@ -4,21 +4,30 @@ Deze week gaan wij wat dieper in op hoe generative AI werkt. Met name willen wij
 Een groot risico van dit type modellen is dat het voor ons heel moeilijk wordt om nog realiteit van gegenereerde content te onderscheiden. Wij kunnen niet meer zeggen wat echt is. Hier gaan wij het in het tweede gedeelte van het hoorcollege over hebben.
 
 ## Leerdoelen
-- De student kan met betrek op LLMs de volgende vragen basaal beantwoorden:
-   - Hoe werken large language models?
-   - Wat is de taak waarop zij getraind worden?
-   - Hoe krijgen wij taal in neurale netwerken?
-   - En wat zit dan in de black box? (De Transformer)
-   - Hoe leren large language models?
-- De student ken belangrijke effecten van Deep Fake op de maatschappij en kan deze in concrete voorbeelden herkennen, met name effecten op vertrouwen.
-- De student kan het belang van vertrouwen voor de maatschappij toelichten.
+
+Aan het einde van week 6 kun je:
+
+- Uitleggen wat de principiële opbouw is van een LLM gebaseerd op een transformer model en hoe het taal verwerkt en tekst voorspelt.
+- De verschillende trainingsfases van een taalmodel benoemen en toelichten hoe deze de voorspellingen van het model beïnvloeden.
+- Maatschappelijke risico's herkennen die te maken hebben met de training en toepassing van generatieve KI.
+- Bewuste keuzes maken in de omgang met generatieve KI, gezien hun risico's en beperkingen.
+- Belangrijke effecten van Deep Fake op de maatschappij benoemen en deze in concrete voorbeelden herkennen, met name effecten op vertrouwen.
+- Het belang van vertrouwen voor de maatschappij toelichten.
+- Oplossingsstrategieën voor de bedreiging door Deep Fake benoemen en evalueren.
 
 
 ## Sleutelbegrippen
+- **Sequential modelling, next token prediction**
+- **Word vector & word embedding**
+- **Tokenisation**
+- **Softmax & Temperature**
 - **Transformer model**
-- **Attention**
-- **Temperature**
+- **Attention layer**
+- **Desinformatie, misinformatie & malinformatie**
 - **Deep fake**
+- **Vertrouwen, the trust game**
+- **Stag Hunt en het sociale contract**
+
 
 ## Studiemateriaal
 

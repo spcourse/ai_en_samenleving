@@ -9,8 +9,9 @@ Maar dit levert meteen ook vragen op over wat als een systeem fouten maakt over 
 Aan het einde van week 3 kun je:
 
 - Uitleggen wat classificatie is en beschrijven hoe het werkt.
-- Uitleggen hoe gradient descent een machine-learningmodel leert van trainingsdata.
+- Uitleggen hoe gradient descent een machine learning-model leert van trainingsdata.
 - Gradient descent toepassen op een simpel optimalisatieprobleem.
+- Een model evalueren met MSE en de accuracy bepalen.
 - Uitleggen wat discriminatie is, en beargumenteren wat de rol van discriminatie is in een samenleving en in hoeverre dit problematisch is.
 - Evalueren hoe bepaalde AI praktijken of applicaties discrimineren en een positie betrekken tot het gebruik van deze praktijken/applicaties.
 
@@ -19,8 +20,10 @@ Aan het einde van week 3 kun je:
 - **Classificatie**
 - **Gradient descent**
 - **Sigmoïdefunctie**
+- **Accuracy**
 - **Discriminatie & rechtvaardigheid**
 - **Oppressie, power, privilege & privilege hazard**
+- **Political technology (Winner)**
 - **Allocational & representational harm**
 
 ## Studiemateriaal

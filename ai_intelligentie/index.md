@@ -7,17 +7,20 @@ Bij het werkcollege op donderdag gaan we verder in op intelligentie, daarin beha
 
 
 ## Leerdoelen
-- De student kan het begrip intelligentie uitleggen vanuit verschillende perspectieven en een afweging daarin maken.
+
+Aan het einde van week 7 kun je:
+
+- Het begrip intelligentie uitleggen vanuit verschillende perspectieven en een afweging daarin maken.
 - Een aantal beperkingen en vraagstukken benoemen die spelen in de debat over wat intelligentie is.
 - Een positie innemen ten opzichte van de vraag of een systeem (bv. een KI model) wel of niet intelligent is en deze onderbouwen.
 
 
 ## Sleutelbegrippen
+
 - **Intelligentie**
-- **Extended mind**
-- **Singulariteit**
-- **AGI**
+- **Extended mind theory**
 - **Agentische AI**
+- **Singulariteit**
 - **Turing test**
 
 
@@ -26,9 +29,10 @@ Bij het werkcollege op donderdag gaan we verder in op intelligentie, daarin beha
 - [Hoorcollege 7: AI & Intelligentie deel I](PAIS_HC7_intelligentie1.pdf)
 - [Hoorcollege 7: AI & Intelligentie deel II](PAIS_HC7_intelligentie2.pdf)
 - [Werkcollege 7: AI & Intelligentie](PAIS_WC7_AI&intelligentie.pdf)
+- [Intelligence definitions](intelligence_definitions.pdf)
 - [Turing Test Bet - Kapor VS Kurzweil](https://longbets.org/1/)
 - [Schriftelijk Proeftentamen 2026](PAIS_proeftentamen_2026.pdf)
 
 
 ## Extra materiaal
-- Geen extra materiaal deze week
+- [The OpenAI–Hugging Face Incident](https://www.youtube.com/watch?v=87DyyMV0kCY): Hier legt OpenAI uit wat er precies gebeurd is tijdens het incident. Luister vanaf 2:19 tot 6:35. Let op hoe de presentator het gedrag van de modellen beschrijft.
