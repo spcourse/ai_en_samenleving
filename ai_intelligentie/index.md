@@ -31,6 +31,7 @@ Aan het einde van week 7 kun je:
 - [Werkcollege 7: AI & Intelligentie](PAIS_WC7_AI&intelligentie.pdf)
 - [Intelligence definitions](intelligence_definitions.pdf)
 - [Turing Test Bet - Kapor VS Kurzweil](https://longbets.org/1/)
+- [Werkcollege 8: Proeftentamen](PAIS_WC8_proeftentamen.pdf)
 - [Schriftelijk Proeftentamen 2026](PAIS_proeftentamen_2026.pdf)
 
 

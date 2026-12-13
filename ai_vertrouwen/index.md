@@ -25,6 +25,8 @@ Aan het einde van week 6 kun je:
 - **Attention layer**
 - **Desinformatie, misinformatie & malinformatie**
 - **Deep fake**
+- **Imposter bias**
+- **Liar's dividend**
 - **Vertrouwen, the trust game**
 - **Stag Hunt en het sociale contract**
 
