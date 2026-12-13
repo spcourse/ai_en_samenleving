@@ -10,7 +10,7 @@ Bij het werkcollege op donderdag gaan we verder in op intelligentie, daarin beha
 
 Aan het einde van week 7 kun je:
 
-- Het begrip intelligentie uitleggen vanuit verschillende perspectieven en een afweging daarin maken.
+- Het begrip intelligentie uitleggen vanuit verschillende perspectieven en een afweging maken tussen verschillende definities van intelligentie..
 - Een aantal beperkingen en vraagstukken benoemen die spelen in de debat over wat intelligentie is.
 - Een positie innemen ten opzichte van de vraag of een systeem (bv. een KI model) wel of niet intelligent is en deze onderbouwen.
 
